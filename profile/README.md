@@ -5,38 +5,39 @@
 </picture>
 
 ### No ads. No telemetry. Local AI.
-**Built for you. Approved for work.** — Proudly British OS delta layer for **Ubuntu 26.04 LTS**, **Explorer-free Windows 11**, and **Headless AI nodes**.
+**Built for you. Approved for work.** — Proudly British shared-core OS layer for **Ubuntu 26.04 LTS**, **Explorer-free Windows 11**, **Headless AI nodes**, and **zero-Wine native macOS/Windows app runtimes**.
 
 <img src="../assets/osmund-og-card.png" alt="OSmund — Built for you. Approved for work. Dark and Light out of the box." width="100%">
 
-**[osmund.uk](https://osmund.uk)** · **[osmund.dev](https://osmund.dev)** · **[@OSmundDev](https://x.com/OSmundDev)** · **[Shared Core](https://github.com/osmund-os/core)** · **[Latest Linux Release](https://github.com/osmund-os/obuntu/releases/latest)** · **[Latest Windows Release](https://github.com/osmund-os/obuntu-windows/releases/latest)**
+**[osmund.uk](https://osmund.uk)** · **[Main Monorepo](https://github.com/osmund-os/osmund)** · **[Trust & Zero-Backdoor Charter](https://github.com/osmund-os/osmund/blob/main/TRUST.md)** · **[@OSmundDev on X](https://x.com/OSmundDev)** · **[hello@osmund.uk](mailto:hello@osmund.uk)**
 
 ---
 
-## Repositories
+## Core Repositories
 
 | Repository | What lives here |
 |---|---|
-| **[osmund-os/core](https://github.com/osmund-os/core)** | Shared delta-layer core: OSmund brand kit & 4K wallpapers, **Admiralty Dark** & **White Cliffs of Dover Light** theme generator, canonical MCP & Computer-Use contract (`takeover_grace_ms: 2500` + human safety gates), Cyber Essentials Plus v3.3.1 controls, and unified `osmund` CLI spec. |
-| **[osmund-os/obuntu](https://github.com/osmund-os/obuntu)** | **Ubuntu 26.04.1 LTS** workstation delta: Hyprland + Quickshell, GPG-signed multi-arch APT repo, bootable Btrfs GRUB rollback, zero-RAM CVE scanning, local-first AI + Wayland computer control (`waypilot-core`), `<2 GiB` `amd64`/`arm64` ISOs, and website. |
-| **[osmund-os/obuntu-windows](https://github.com/osmund-os/obuntu-windows)** | **Windows 11** workstation delta: Explorer-free native Rust + Quickshell desktop (`0 MB` Explorer RAM), 22+ Windows AI/telemetry policies disabled, full Linux-parity `obuntu-local` & `obuntu-computer` MCP servers, and Inno/WinGet packaging. |
-| **[osmund-os/obuntu-ai](https://github.com/osmund-os/obuntu-ai)** | Open-source local AI training pipelines, benchmarks, and hardware-tuned inference tooling. |
-| **[osmund-os/obuntu-cloud](https://github.com/osmund-os/obuntu-cloud)** | Optional open-source fleet compliance & signed policy sync. |
-| **[osmund-os/homebrew-obuntu](https://github.com/osmund-os/homebrew-obuntu)** | Official macOS Homebrew tap (`brew install --cask osmund-os/obuntu/try-obuntu`) for Apple Silicon Macs. |
-| **[osmund-os/.github](https://github.com/osmund-os/.github)** | Organization profile, community health files, and shared branding assets. |
+| **[osmund-os/osmund](https://github.com/osmund-os/osmund)** | **Flagship monorepo:** `#![forbid(unsafe_code)]` Rust shared traits (`osmund-core`, `osmund-mcp`, `osmund-doctor-core`), 72-component shared Quickshell UI, **Admiralty Dark** & **White Cliffs of Dover Light** palettes, Linux/Windows/Headless deltas, zero-Wine `mac-aot` & `win-aot` native runtimes, local AI hub, and [`osmund.uk`](https://osmund.uk). |
+| **[osmund-os/osmund-wm](https://github.com/osmund-os/osmund-wm)** | Zero-unsafe native Wayland tiling compositor with Hyprland config/IPC compatibility and built-in MCP control. |
+| **[osmund-os/osmund-shell](https://github.com/osmund-os/osmund-shell)** | High-speed native Quickshell drop-in desktop shell with lower idle RAM and startup latency. |
+| **[osmund-os/flea](https://github.com/osmund-os/flea)** | Ultra-fast GPU-accelerated file manager & launcher for Linux and Windows. |
+| **[osmund-os/.github](https://github.com/osmund-os/.github)** | Organization profile, community health files, and canonical brand assets. |
+
+*(Legacy transitional repositories `obuntu`, `obuntu-windows`, `obuntu-ai`, `obuntu-cloud`, and `homebrew-obuntu` remain online to preserve zero-breakage upgrades for existing machines while consolidating into `osmund-os/osmund`.)*
 
 ---
 
 ## What makes OSmund different
 
-- **Untouched upstream OS underneath, thin delta layer on top.** On Ubuntu 26.04 LTS, `/etc/os-release`, the Canonical kernel, and official security updates stay 100% untouched. On Windows 11, official Windows Update stays intact while `explorer.exe`, Recall, Copilot, and consumer telemetry are stripped out cleanly.
-- **Admiralty Dark & White Cliffs of Dover Light out of the box.** Coordinated British dark and light themes synced across Linux, Windows, and Web from a single manifest in [`osmund-os/core`](https://github.com/osmund-os/core).
-- **Zero telemetry and Cyber Essentials Plus v3.3.1 ready.** Telemetry daemons removed/pinned out, browsers and CLIs hardened, LUKS2/BitLocker + Secure Boot + host firewall + CVE evidence exports ready for work compliance.
-- **Local-first AI & human-first Computer Use.** Local AI that sleeps at 0% idle, 4-tier VRAM/RAM/NVMe GGUF tuning, and semantic AT-SPI2/Win32/OCR desktop automation with a mandatory pre-takeover grace countdown (`takeover_grace_ms: 2500`), instant mouse-yank override, and `Esc Esc` kill switch.
+- **Untouched upstream OS underneath, lean delta layer on top.** On Ubuntu 26.04 LTS (`1.2 GB` idle RAM), `/etc/os-release`, the Canonical kernel, and official security updates stay untouched. On Windows 11 (`0 MB` Explorer RAM), Windows Update, Defender, and BitLocker stay intact while `explorer.exe`, Recall, Copilot, and 22+ telemetry policies are stripped cleanly (100% reversible).
+- **Headless AI nodes under `400 MB` RAM.** Tailscale-only zero-public-ports, non-root Bubblewrap sandboxes, LUKS2 + optional TPM2 unlock, and deferred restarts for spare PCs and cloud VPSs.
+- **Admiralty Dark & White Cliffs of Dover Light out of the box.** Coordinated British dark and light themes synced across Linux, Windows, and [`osmund.uk`](https://osmund.uk) from a single manifest.
+- **Local-first AI & human-first Computer Use.** Local AI sleeps at `0%` idle, tunes across 4 hardware tiers (VRAM/RAM/NVMe/RPC), and guards every MCP desktop action with a `2.5s` pre-takeover grace countdown, instant mouse-yank override, and `Esc Esc` kill switch.
+- **Privacy, security, and zero backdoors.** 100% open-source, local-first, zero telemetry, and no central user server. Every line is auditable on GitHub, and we will reject any request to weaken security or insert backdoors — see [`TRUST.md`](https://github.com/osmund-os/osmund/blob/main/TRUST.md).
 
 ---
 
 ## Licensing & Transparency
 
-- **Open Source:** MIT Licensed (£0).
-- **Code Signing & Privacy:** Every release binary and ISO ships with verifiable `SHA256SUMS` built exclusively on public GitHub-hosted runners.
+- **Open Source:** MIT Licensed (£0 forever).
+- **Code Signing & Privacy:** Signed APT metadata, verifiable `SHA256SUMS` built on public GitHub-hosted runners, and direct security contact at `security@osmund.uk`.
