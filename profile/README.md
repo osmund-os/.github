@@ -18,8 +18,8 @@
 | Repository | What lives here |
 |---|---|
 | **[osmund-os/osmund](https://github.com/osmund-os/osmund)** | **Flagship monorepo:** `#![forbid(unsafe_code)]` Rust shared traits (`osmund-core`, `osmund-mcp`, `osmund-doctor-core`), 72-component shared Quickshell UI, **Admiralty Dark** & **White Cliffs of Dover Light** palettes, Linux/Windows/Headless deltas, zero-Wine `mac-aot` & `win-aot` native runtimes, local AI hub, and [`osmund.uk`](https://osmund.uk). |
-| **[osmund-os/osmund-wm](https://github.com/osmund-os/osmund-wm)** | Zero-unsafe native Wayland tiling compositor with Hyprland config/IPC compatibility and built-in MCP control. |
-| **[osmund-os/osmund-shell](https://github.com/osmund-os/osmund-shell)** | High-speed native Quickshell drop-in desktop shell with lower idle RAM and startup latency. |
+| **[osmund-os/osmund-wm](https://github.com/osmund-os/osmund-wm)** | **Alpha.** Wayland tiling compositor in Bloodlang with Hyprland config/IPC compatibility and built-in MCP control. Not ready as a real login session yet. |
+| **[osmund-os/osmund-shell](https://github.com/osmund-os/osmund-shell)** | **Alpha.** Desktop shell in pure Bloodlang that runs OSmund's own Quickshell QML. Not yet a general Quickshell replacement. |
 | **[osmund-os/flea](https://github.com/osmund-os/flea)** | Ultra-fast GPU-accelerated file manager & launcher for Linux and Windows. |
 | **[osmund-os/.github](https://github.com/osmund-os/.github)** | Organization profile, community health files, and canonical brand assets. |
 
